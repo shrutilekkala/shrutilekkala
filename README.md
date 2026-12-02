@@ -20,11 +20,6 @@
   <img src="https://img.shields.io/badge/Distributed%20Systems-151923?style=flat-square&logo=apachekafka&logoColor=FF9D57" alt="Distributed Systems" />
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/shrutilekkala/"><img src="https://img.shields.io/badge/LinkedIn-9D83FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shrutilekkala@gmail.com"><img src="https://img.shields.io/badge/Email-151923?style=for-the-badge&logo=gmail&logoColor=C9FF5A" alt="Email" /></a>
-</p>
-
 </div>
 
 ## About me
