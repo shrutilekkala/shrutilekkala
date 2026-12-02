@@ -31,14 +31,15 @@
 
 I'm **Shruti**, a software engineer who builds at the intersection of **AI, backend systems, and product engineering**.
 
-I enjoy turning fuzzy ideas into dependable software: an interface people understand, an API that behaves predictably, an AI workflow that can be evaluated, and infrastructure that tells us when something goes wrong. My work spans agentic AI, LLM applications, distributed services, real-time products, data pipelines, and developer tooling.
+I enjoy turning fuzzy ideas into dependable software: an interface people understand, an API that behaves predictably, an AI workflow that can be evaluated, and data products that support better decisions. My work spans agentic AI, machine learning engineering, data science, LLM applications, forecasting, optimization, backend services, and data pipelines.
 
 ```python
 shruti = {
-    "building": ["AI-native products", "distributed backends", "developer infrastructure"],
-    "cares_about": ["reliability", "clear system boundaries", "useful interfaces"],
-    "currently_exploring": ["agent evaluation", "MCP", "observable AI systems"],
-    "open_to": "software and AI engineering opportunities",
+    "roles": ["Agentic AI Engineer", "AI / ML Engineer", "Data Scientist"],
+    "building": ["AI-native products", "decision systems", "data products"],
+    "cares_about": ["reliability", "measurable outcomes", "clear system boundaries"],
+    "currently_exploring": ["agent evaluation", "MCP", "forecasting", "optimization"],
+    "open_to": "AI, ML, data science, and software engineering opportunities",
 }
 ```
 
@@ -55,13 +56,17 @@ shruti = {
 ### Cloud, infrastructure & ML
 <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,pytorch,githubactions&theme=dark" alt="AWS, Azure, GCP, Docker, Kubernetes, Terraform, PyTorch, and GitHub Actions" />
 
+### Agentic AI, ML & data science
+
+`LangGraph` · `MCP` · `Hugging Face` · `LLM evaluation` · `Structured generation` · `scikit-learn` · `Pandas` · `NumPy` · `OR-Tools` · `Forecasting` · `Optimization` · `PostgreSQL`
+
 </div>
 
 <details>
 <summary><b>More of my toolkit</b></summary>
 <br>
 
-`LLMs` · `RAG` · `MCP` · `Agent orchestration` · `Evaluation` · `Guardrails` · `gRPC` · `WebSockets` · `SSE` · `PySpark` · `Airflow` · `dbt` · `Snowflake` · `OpenTelemetry` · `Prometheus` · `Grafana`
+`LLMs` · `RAG` · `Agent orchestration` · `Provider abstraction` · `Guardrails` · `Observability` · `gRPC` · `WebSockets` · `SSE` · `PySpark` · `Airflow` · `dbt` · `Snowflake` · `Prometheus` · `Grafana`
 
 </details>
 
@@ -71,6 +76,15 @@ shruti = {
 <tr>
 <td width="50%" valign="top">
 
+### 🧭 [SupplyGraph AI](https://github.com/shrutilekkala/supplygraph-ai)
+
+An agentic supply-chain planning platform combining genuine local LLM inference, demand forecasting, multi-echelon optimization, MCP tools, and governed transaction execution.
+
+`LangGraph` `MCP` `Hugging Face` `OR-Tools` `FastAPI` `React` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
 ### ⚡ [SmartAdQuery](https://github.com/shrutilekkala/Smart-Ad-Query)
 
 Ask advertising questions in plain English and receive grounded results with supporting rows, citations, confidence, and explicit limitations.
@@ -78,33 +92,24 @@ Ask advertising questions in plain English and receive grounded results with sup
 `React` `TypeScript` `FastAPI` `SQLite` `Docker`
 
 </td>
-<td width="50%" valign="top">
-
-### 🔭 [FastAPI AI Telemetry](https://github.com/shrutilekkala/fastapi-ai-telemetry)
-
-Privacy-conscious observability across request, retrieval, and model boundaries, designed to isolate failures rather than create new ones.
-
-`Python` `FastAPI` `Prometheus` `ASGI` `Docker`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [cppkv](https://github.com/shrutilekkala/distributed-key-value-store)
+### 📈 [Retail Sales Analytics](https://github.com/shrutilekkala/ML)
 
-A multithreaded C++ key-value server exploring sharded locking, worker pools, TTL, persistence, crash recovery, and performance tradeoffs.
+An end-to-end financial and retail analytics project using a normalized SQL data model, exploratory analysis, feature engineering, and regression forecasting to identify revenue drivers.
 
-`C++17` `POSIX sockets` `Concurrency` `CMake`
+`Python` `SQL` `Machine Learning` `Forecasting` `Data Analysis`
 
 </td>
 <td width="50%" valign="top">
 
-### 🛰️ [Collaborative Pinboard](https://github.com/shrutilekkala/realtime-collab-pinboard)
+### 🛒 [Shelf Intelligence Engine](https://github.com/shrutilekkala/autonomous-ai-engine)
 
-A real-time visual workspace that keeps concurrent clients synchronized through WebSockets and a durable backend.
+A retail decision-support pipeline for stockout-risk modeling, demand forecasting, anomaly detection, shelf allocation, and prioritized operational alerts.
 
-`React` `FastAPI` `WebSockets` `PostgreSQL` `Redis`
+`Python` `DuckDB` `dbt` `scikit-learn` `Forecasting` `Anomaly Detection`
 
 </td>
 </tr>
