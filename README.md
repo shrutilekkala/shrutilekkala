@@ -8,14 +8,14 @@
 
 <p>
   <img src="https://img.shields.io/badge/Software%20Engineering-FF9D57?style=for-the-badge&logo=codeforces&logoColor=07090D" alt="Software Engineering" />
-  <img src="https://img.shields.io/badge/Full--Stack-57E4DA?style=for-the-badge&logo=react&logoColor=07090D" alt="Full-Stack Engineering" />
   <img src="https://img.shields.io/badge/Backend-C9FF5A?style=for-the-badge&logo=fastapi&logoColor=07090D" alt="Backend Engineering" />
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-9D83FF?style=for-the-badge&logo=pytorch&logoColor=white" alt="AI and Machine Learning" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-57E4DA?style=for-the-badge&logo=probot&logoColor=07090D" alt="Agentic AI Engineering" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/LLM%20Systems-151923?style=flat-square&logo=openai&logoColor=C9FF5A" alt="LLM Systems" />
-  <img src="https://img.shields.io/badge/AI%20Agents-151923?style=flat-square&logo=probot&logoColor=9D83FF" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Data%20Science-151923?style=flat-square&logo=scikitlearn&logoColor=9D83FF" alt="Data Science" />
   <img src="https://img.shields.io/badge/RAG%20%2B%20MCP-151923?style=flat-square&logo=databricks&logoColor=57E4DA" alt="Retrieval-Augmented Generation and Model Context Protocol" />
   <img src="https://img.shields.io/badge/Distributed%20Systems-151923?style=flat-square&logo=apachekafka&logoColor=FF9D57" alt="Distributed Systems" />
 </p>
@@ -29,13 +29,13 @@
 
 ## About me
 
-I'm **Shruti**, a software engineer who builds at the intersection of **AI, backend systems, and product engineering**.
+I'm **Shruti**, a software engineer who builds across **backend engineering, AI/ML, and agentic AI**.
 
 I enjoy turning fuzzy ideas into dependable software: an interface people understand, an API that behaves predictably, an AI workflow that can be evaluated, and data products that support better decisions. My work spans agentic AI, machine learning engineering, data science, LLM applications, forecasting, optimization, backend services, and data pipelines.
 
 ```python
 shruti = {
-    "roles": ["Agentic AI Engineer", "AI / ML Engineer", "Data Scientist"],
+    "roles": ["Software Engineer", "Backend Engineer", "AI / ML Engineer", "Agentic AI Engineer"],
     "building": ["AI-native products", "decision systems", "data products"],
     "cares_about": ["reliability", "measurable outcomes", "clear system boundaries"],
     "currently_exploring": ["agent evaluation", "MCP", "forecasting", "optimization"],
@@ -58,7 +58,18 @@ shruti = {
 
 ### Agentic AI, ML & data science
 
-`LangGraph` · `MCP` · `Hugging Face` · `LLM evaluation` · `Structured generation` · `scikit-learn` · `Pandas` · `NumPy` · `OR-Tools` · `Forecasting` · `Optimization` · `PostgreSQL`
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-151923?style=for-the-badge&logo=langchain&logoColor=C9FF5A" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-151923?style=for-the-badge&logo=modelcontextprotocol&logoColor=57E4DA" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-151923?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OR--Tools-151923?style=for-the-badge&logo=google&logoColor=9D83FF" alt="Google OR-Tools" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/scikit--learn-151923?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-151923?style=for-the-badge&logo=pandas&logoColor=57E4DA" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-151923?style=for-the-badge&logo=numpy&logoColor=C9FF5A" alt="NumPy" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-151923?style=for-the-badge&logo=openai&logoColor=9D83FF" alt="LLM Evaluation" />
+</p>
 
 </div>
 
