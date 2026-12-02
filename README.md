@@ -57,7 +57,7 @@ shruti = {
   <img src="https://img.shields.io/badge/LangGraph-151923?style=for-the-badge&logo=langchain&logoColor=C9FF5A" alt="LangGraph" />
   <img src="https://img.shields.io/badge/MCP-151923?style=for-the-badge&logo=modelcontextprotocol&logoColor=57E4DA" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Hugging%20Face-151923?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/OR--Tools-151923?style=for-the-badge&logo=google&logoColor=9D83FF" alt="Google OR-Tools" />
+  <img src="https://img.shields.io/badge/RAG-151923?style=for-the-badge&logo=databricks&logoColor=9D83FF" alt="Retrieval-Augmented Generation" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/scikit--learn-151923?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
